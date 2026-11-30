@@ -42,14 +42,14 @@
 <!-- AUTO:STATUS:START -->
 ### Status right now (auto-updated)
 
-**Last update:** 30-11-2026, 00:49 CET (Europe/Madrid).
+**Last update:** 30-11-2026, 08:10 CET (Europe/Madrid).
 
 - **GTA VI:** released on 19-11-2026 on PS5 and Xbox Series X|S; no PC version announced.
 - **Unofficial port:** no public project is playable; the best state is menus and a black world load.
-- **GitHub:** `gta 6` 20,977 · `gta6` 17,944 · `leonida` 2,945 · `topic:gta6` 1,170.
-- **XCL:** 8.9k stars · 2,045 issues+PRs · last push 2026-11-29.
-- **VIctory:** 14.4k stars · 2,445 issues+PRs · last push 2026-11-25.
-- **Leonida:** 3.5k stars · 757 issues+PRs · last push 2026-11-29.
+- **GitHub:** `gta 6` 21,000 · `gta6` 17,954 · `leonida` 2,950 · `topic:gta6` 1,172.
+- **XCL:** 8.9k stars · 2,021 issues+PRs · last push 2026-11-30.
+- **VIctory:** 14.5k stars · 2,454 issues+PRs · last push 2026-11-25.
+- **Leonida:** 3.6k stars · 795 issues+PRs · last push 2026-11-30.
 - **Legal:** Take-Two continues DMCA takedowns; the 18-11 notice is about GTA V (Muguet), not GTA VI.
 - **Cloud:** GTA VI on Xbox Cloud Gaming is console-only; on PC only Remote Play from a console.
 
