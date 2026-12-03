@@ -1,26 +1,26 @@
 {
-  "generated_at_utc": "2026-12-02T07:41:50+00:00",
-  "generated_at_local": "2026-12-02T08:41:50+01:00",
+  "generated_at_utc": "2026-12-03T09:59:16+00:00",
+  "generated_at_local": "2026-12-03T10:59:16+01:00",
   "timezone": "Europe/Madrid",
   "timezone_label": "CET",
   "source": "GitHub API",
   "counts": {
-    "gta 6": 21344,
-    "gta6": 18091,
-    "leonida": 2994,
-    "\"grand theft auto vi\"": 394,
-    "topic:gta6": 1261,
-    "topic:xbox-series-x": 94,
-    "topic:reverse-engineer-anything": 22
+    "gta 6": 21403,
+    "gta6": 18138,
+    "leonida": 3019,
+    "\"grand theft auto vi\"": 392,
+    "topic:gta6": 1285,
+    "topic:xbox-series-x": 95,
+    "topic:reverse-engineer-anything": 23
   },
   "repos": {
     "xcl-dev/xcl": {
       "full_name": "xcl-dev/xcl",
       "html_url": "https://github.com/xcl-dev/xcl",
-      "stars": 8981,
-      "forks": 1239,
-      "open_issues": 1904,
-      "pushed_at": "2026-12-02T07:37:29Z",
+      "stars": 9071,
+      "forks": 1244,
+      "open_issues": 1832,
+      "pushed_at": "2026-12-03T09:46:31Z",
       "archived": false
     },
     "Marvisak/VIctory": {
@@ -35,19 +35,19 @@
     "ubiquitarianism/leonida": {
       "full_name": "ProjectLeonida/mandy",
       "html_url": "https://github.com/ProjectLeonida/mandy",
-      "stars": 4677,
-      "forks": 1004,
-      "open_issues": 269,
-      "pushed_at": "2026-12-02T07:35:14Z",
+      "stars": 5277,
+      "forks": 1160,
+      "open_issues": 351,
+      "pushed_at": "2026-12-03T09:12:50Z",
       "archived": false
     },
     "R0Y00/Xbox2Windows": {
       "full_name": "R0Y00/Xbox2Windows",
       "html_url": "https://github.com/R0Y00/Xbox2Windows",
-      "stars": 2091,
-      "forks": 246,
-      "open_issues": 280,
-      "pushed_at": "2026-12-02T05:44:37Z",
+      "stars": 2093,
+      "forks": 241,
+      "open_issues": 241,
+      "pushed_at": "2026-12-03T08:57:49Z",
       "archived": false
     },
     "LooperSalty/AnyXboxX": {
@@ -72,27 +72,27 @@
       "full_name": "californiaAlmonds/OpenScarlett",
       "html_url": "https://github.com/californiaAlmonds/OpenScarlett",
       "stars": 109,
-      "forks": 17,
-      "open_issues": 18,
-      "pushed_at": "2026-12-02T05:09:02Z",
+      "forks": 16,
+      "open_issues": 21,
+      "pushed_at": "2026-12-02T13:00:08Z",
       "archived": false
     },
     "Ahmet-Dedeler/awesome-gta6-reverse-engineering": {
       "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
       "html_url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "stars": 983,
-      "forks": 67,
-      "open_issues": 2,
-      "pushed_at": "2026-12-02T04:20:15Z",
+      "stars": 1010,
+      "forks": 72,
+      "open_issues": 3,
+      "pushed_at": "2026-12-02T23:40:09Z",
       "archived": false
     },
     "4lwayz/portwatch-vi": {
       "full_name": "4lwayz/portwatch-vi",
       "html_url": "https://github.com/4lwayz/portwatch-vi",
-      "stars": 8102,
-      "forks": 243,
-      "open_issues": 351,
-      "pushed_at": "2026-12-02T05:32:53Z",
+      "stars": 8246,
+      "forks": 249,
+      "open_issues": 361,
+      "pushed_at": "2026-12-03T09:16:51Z",
       "archived": false
     }
   },
